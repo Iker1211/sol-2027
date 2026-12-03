@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOL-2027 — Find Your Real 13-Month Birthday &amp; 2027 Fixed Calendar Explorer</title>
+  <meta
+    name="description"
+    content="From 1928 to 1989, Kodak ran on 13 equal 28-day months. Convert any date to the International Fixed Calendar, discover if you were born in Month 7 (SOL), download your 1080×1920 story card, and explore all 365 days of 2027."
+  />
+  <meta name="theme-color" content="#F4F0E8" />
+  <meta name="p:domain_verify" content="507d18fd134c45705fc9200e82524d12"/>
+  <link rel="canonical" href="https://sol-2027.vercel.app/" />
+  <link rel="alternate" hreflang="en" href="https://sol-2027.vercel.app/" />
+  <link rel="alternate" hreflang="de" href="https://sol-2027.vercel.app/de" />
+  <link rel="alternate" hreflang="es" href="https://sol-2027.vercel.app/es" />
+  <link rel="alternate" hreflang="x-default" href="https://sol-2027.vercel.app/" />
+
+  <!-- Structured Data: SoftwareApplication + FAQPage JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "SOL-2027 13-Month Calendar Explorer & Birthday Converter",
+        "operatingSystem": "All (Web Browser, iOS, Android, macOS, Windows, Linux)",
+        "applicationCategory": "ProductivityApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        "url": "https://sol-2027.vercel.app/",
+        "description": "Free web application to convert any Gregorian date to the 13-month International Fixed Calendar, discover Month 07: SOL birthdays, explore the 2027 perpetual matrix, preview printable sheets, and export 1-click RFC 5545 .ics calendars for Google, Apple, and Outlook.",
+        "featureList": [
+          "Gregorian to 13-month International Fixed Calendar converter",
+          "Month 07: SOL birthday detector with downloadable 1080x1920 story card",
+          "1-Click RFC 5545 .ics calendar export for Google Calendar, Apple Calendar, and Outlook",
+          "Interactive 365-day 2027 matrix with dual-date Gregorian staircase and 13 UTC New Moons",
+          "Instant 1-Page printable overview preview modal"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the International Fixed Calendar (IFC) and Month 07: SOL?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The International Fixed Calendar divides the solar year into 13 identical 28-day months of exactly four 7-day weeks. Because 13 × 28 = 364 days, an intercalary holiday called Year Day (December 29 IFC / December 31 Gregorian) is added outside the weekday cycle. The 13th month is SOL, inserted at midsummer between June and July (June 18 – July 15 Gregorian)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the free 13-month birthday converter work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enter any Gregorian birth date or select a date in 2027. The converter calculates the day of the year (1–365) and maps it directly to the perpetual 13×28 grid. If your birthday falls between June 18 and July 15, you discover your true Month 07 (SOL) birthday and can download a high-resolution 1080×1920 story card."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I export the 2027 13-month calendar to Google, Apple, or Outlook Calendar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Click the 'Sync .ics' button on the homepage. The web app instantly generates an RFC 5545 compliant SOL-2027-Google-Apple-Calendar.ics file containing 32 events: all 13 IFC month starts, Month 07 SOL, 13 UTC New Moons, 4 solar solstices/equinoxes, and Year Day. Import it into your calendar app with events marked transparent so your regular schedule remains unobstructed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Did Kodak really use a 13-month calendar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. George Eastman adopted the Cotsworth International Fixed Calendar at Eastman Kodak in 1928. Kodak ran all internal operations, production schedules, payroll, and financial quarters on 13 equal 28-day periods for 61 years until 1989."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- OpenGraph / Social Rich Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SOL-2027 · International Fixed Calendar" />
+  <meta property="og:title" content="Find Your Real 13-Month Birthday (SOL-2027 Explorer)" />
+  <meta
+    property="og:description"
+    content="July 1 is actually SOL 14. Explore the 13×28+1 calendar George Eastman's Kodak used for 61 years — with exact 2027 lunar phases, solstices, and printable wall editions."
+  />
+  <meta property="og:url" content="https://sol-2027.vercel.app/" />
+  <meta property="og:image" content="https://sol-2027.vercel.app/assets/og-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="SOL-2027 International Fixed Calendar — July 1 is SOL 14, beside the Walnut-Framed Swiss Archival 2027 print" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Find Your Real 13-Month Birthday — SOL-2027" />
+  <meta
+    name="twitter:description"
+    content="13 equal 28-day months + Year Day. Convert your birthday, see if you shifted into SOL, and explore all 13 New Moons of 2027."
+  />
+  <meta name="twitter:image" content="https://sol-2027.vercel.app/assets/og-card.jpg" />
+
+  <!-- Crisp Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23D94420'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-weight='800' font-size='34' fill='%23F4F0E8' text-anchor='middle'%3E13%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link -->
+  <a class="skip-link" href="#converter">Skip to Birthday Converter</a>
+
+  <!-- Single 56px Sticky Masthead (Wave 23 Web v2) -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="SOL-2027 Home">
+        <span class="brand-badge">13×28+1</span>
+        <span class="brand-title">SOL · 2027</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#wall-editions" class="nav-link">Editions</a>
+
+        <div class="nav-dropdown-wrap">
+          <button type="button" class="nav-dropdown-trigger" id="guides-menu-btn" aria-expanded="false" aria-haspopup="true">
+            Guides <span class="arrow-down" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" id="guides-menu" role="menu" aria-labelledby="guides-menu-btn" hidden>
+            <div class="dropdown-col">
+              <span class="dropdown-heading">Use Cases</span>
+              <a href="/adhd" role="menuitem">ADHD Planner</a>
+              <a href="/goodnotes" role="menuitem">GoodNotes iPad</a>
+              <a href="/homeschool" role="menuitem">Homeschool</a>
+              <a href="/cycle-syncing" role="menuitem">Cycle Syncing</a>
+            </div>
+            <div class="dropdown-col">
+              <span class="dropdown-heading">Tools &amp; Science</span>
+              <a href="/kodak" role="menuitem">Kodak 1928</a>
+              <a href="/moons" role="menuitem">13 New Moons</a>
+              <a href="/year-day" role="menuitem">Year Day</a>
+              <a href="/2027" role="menuitem">2027 Overview</a>
+            </div>
+            <div class="dropdown-col">
+              <span class="dropdown-heading">Print &amp; Gifts</span>
+              <a href="/wall-calendar" role="menuitem">Wall Calendars</a>
+              <a href="/printable" role="menuitem">Printable PDF</a>
+              <a href="/gifts" role="menuitem">2027 Gift Guide</a>
+              <a href="/holiday-deals" role="menuitem">Holiday Deals</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Locale Switcher -->
+        <div class="locale-switcher" role="navigation" aria-label="Language selection">
+          <a href="/" class="locale-link is-active" hreflang="en" aria-current="page">EN</a>
+          <span class="locale-sep" aria-hidden="true">·</span>
+          <a href="/de" class="locale-link" hreflang="de">DE</a>
+          <span class="locale-sep" aria-hidden="true">·</span>
+          <a href="/es" class="locale-link" hreflang="es">ES</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://7622406416853.gumroad.com/l/vaoynm"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-vermilion btn-header-cta"
+          data-config-link="GUMROAD_FREE_URL"
+        >Free PDF $0+</a>
+        
+        <button type="button" class="mobile-menu-toggle" id="btn-mobile-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-icon" aria-hidden="true">≡</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" hidden role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-content">
+      <div class="mobile-drawer-header">
+        <span class="brand-title">SOL · 2027</span>
+        <button type="button" class="mobile-drawer-close" id="btn-mobile-drawer-close" aria-label="Close menu">×</button>
+      </div>
+      <div class="mobile-drawer-locales">
+        <a href="/" class="locale-pill is-active">English</a>
+        <a href="/de" class="locale-pill">Deutsch</a>
+        <a href="/es" class="locale-pill">Español</a>
+      </div>
+      <div class="mobile-drawer-nav">
+        <div class="drawer-group">
+          <span class="drawer-heading">Editions &amp; Conversion</span>
+          <a href="#wall-editions" class="drawer-link drawer-close-on-click">Editions &amp; Prints</a>
+          <a href="https://7622406416853.gumroad.com/l/vaoynm" target="_blank" rel="noopener noreferrer" class="drawer-link">Free Starter PDF ($0+)</a>
+          <a href="https://7622406416853.gumroad.com/l/puqgl" target="_blank" rel="noopener noreferrer" class="drawer-link">Master Digital Bundle ($15)</a>
+        </div>
+        <div class="drawer-group">
+          <span class="drawer-heading">Use Cases</span>
+          <a href="/adhd" class="drawer-link">ADHD Planner</a>
+          <a href="/goodnotes" class="drawer-link">GoodNotes iPad</a>
+          <a href="/homeschool" class="drawer-link">Homeschool</a>
+          <a href="/cycle-syncing" class="drawer-link">Cycle Syncing</a>
+        </div>
+        <div class="drawer-group">
+          <span class="drawer-heading">Tools &amp; Science</span>
+          <a href="/kodak" class="drawer-link">Kodak 1928</a>
+          <a href="/moons" class="drawer-link">13 New Moons</a>
+          <a href="/year-day" class="drawer-link">Year Day</a>
+          <a href="/2027" class="drawer-link">2027 Overview</a>
+        </div>
+        <div class="drawer-group">
+          <span class="drawer-heading">Print &amp; Gifts</span>
+          <a href="/wall-calendar" class="drawer-link">Wall Calendars</a>
+          <a href="/printable" class="drawer-link">Printable PDF</a>
+          <a href="/gifts" class="drawer-link">2027 Gift Guide</a>
+          <a href="/holiday-deals" class="drawer-link">Holiday Deals</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- =================================================================== -->
+    <!-- SECTION 1: HERO BIRTHDAY CONVERTER                                  -->
+    <!-- =================================================================== -->
+    <section id="converter" class="hero-section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Input Controls & Pitch -->
+          <div class="hero-controls">
+            <h1 id="hero-heading" class="hero-title">
+              Find Your Real <span class="accent-text nowrap">13&#8209;Month</span> Birthday.
+            </h1>
+            <p class="hero-lead">
+              For 61 years, Eastman Kodak ran on 13 equal 28-day months plus one timeless Year Day.
+            </p>
+
+            <!-- Date Picker Module -->
+            <form id="birthday-form" class="picker-card" autocomplete="off" novalidate>
+              <div class="picker-header">
+                <span class="mono-label">ENTER GREGORIAN DATE</span>
+                <button type="button" id="btn-feb29" class="leap-trigger" title="Inspect Gregorian Feb 29 leapling behavior">
+                  Born Feb 29?
+                </button>
+              </div>
+
+              <div class="picker-inputs">
+                <div class="field">
+                  <label for="greg-month" class="field-label">Month</label>
+                  <select id="greg-month" name="month" aria-label="Gregorian Month">
+                    <option value="1">01 · January</option>
+                    <option value="2">02 · February</option>
+                    <option value="3">03 · March</option>
+                    <option value="4">04 · April</option>
+                    <option value="5">05 · May</option>
+                    <option value="6">06 · June</option>
+                    <option value="7" selected>07 · July</option>
+                    <option value="8">08 · August</option>
+                    <option value="9">09 · September</option>
+                    <option value="10">10 · October</option>
+                    <option value="11">11 · November</option>
+                    <option value="12">12 · December</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="greg-day" class="field-label">Day</label>
+                  <select id="greg-day" name="day" aria-label="Gregorian Day"></select>
+                </div>
+              </div>
+
+              <!-- 3 Quick-Pick Chips -->
+              <div class="presets-block">
+                <span class="mono-label">QUICK-PICK DATES</span>
+                <div class="preset-chips" role="group" aria-label="Quick-pick dates">
+                  <button type="button" class="chip is-active" data-month="7" data-day="1">July 1 → SOL 14</button>
+                  <button type="button" class="chip" data-month="12" data-day="31">Dec 31 → Year Day</button>
+                  <button type="button" class="chip" data-preset="today">Today</button>
+                </div>
+              </div>
+            </form>
+            <p class="basics-micro-strip">
+              Free 10-file kit &amp; .ics ($0+) · $15 full 35-file 300 DPI pack · Dual dates so you never miss a meeting.
+            </p>
+          </div>
+
+          <!-- Right Column: Archival Specimen Reveal Card -->
+          <div class="reveal-wrap" aria-live="polite">
+            <article id="reveal-card" class="reveal-card">
+              <div class="reveal-top">
+                <span id="reveal-greg-tag" class="mono-tag">GREGORIAN: JULY 1, 2027</span>
+                <span id="reveal-doy-tag" class="mono-tag">DAY 182 OF 365</span>
+              </div>
+
+              <div class="reveal-hero">
+                <div class="reveal-month-meta">
+                  <span id="reveal-month-ordinal" class="month-pill">MONTH 07 OF 13</span>
+                  <span id="reveal-month-span" class="month-span">JUN 18 – JUL 15</span>
+                  <span id="reveal-rarity-pill" class="rarity-pill is-sol">★ RARE 7.7% SOL CLUB</span>
+                </div>
+                <div id="reveal-date-display" class="reveal-date is-sol">SOL 14</div>
+                <p id="reveal-subtitle" class="reveal-subtitle">
+                  Month 7 of 13 — The Forgotten Summer Solstice Month placed cleanly between June and July.
+                </p>
+              </div>
+
+              <!-- 3-Column Weekday & Sky Metadata -->
+              <div class="reveal-metrics">
+                <div class="metric-cell">
+                  <span class="metric-label">2027 REAL-WORLD</span>
+                  <strong id="reveal-real-wd" class="metric-val">Thursday</strong>
+                </div>
+                <div class="metric-cell">
+                  <span class="metric-label">PERPETUAL IFC</span>
+                  <strong id="reveal-perp-wd" class="metric-val">Saturday</strong>
+                </div>
+                <div class="metric-cell">
+                  <span class="metric-label">2027 LUNAR SKY</span>
+                  <strong id="reveal-moon" class="metric-val">☾ Waning Crescent</strong>
+                </div>
+              </div>
+
+              <!-- Personal Discovery Callout -->
+              <div id="reveal-fact-box" class="fact-box">
+                <span class="fact-kicker">PERSONAL DISCOVERY</span>
+                <p id="reveal-fact-text" class="fact-text"></p>
+              </div>
+
+              <!-- Mini 28-Day Visual Month Block -->
+              <div class="mini-month-wrap">
+                <div class="mini-month-header">
+                  <span id="mini-month-title" class="mono-label">07 · SOL (28 DAYS)</span>
+                  <span id="mini-month-note" class="mono-label muted">2027 REAL-WORLD: FRI–THU</span>
+                </div>
+                <div id="mini-month-grid" class="mini-month-grid" aria-hidden="true"></div>
+              </div>
+
+              <!-- Primary Vermilion CTA + 1 Quiet Utility Row (Wave 23) -->
+              <div class="reveal-actions">
+                <a
+                  href="https://7622406416853.gumroad.com/l/vaoynm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-vermilion btn-reveal-cta"
+                  data-config-link="GUMROAD_FREE_URL"
+                >
+                  Download Free 10-File Starter Kit ($0+) →
+                </a>
+
+                <div class="reveal-utility-row" role="group" aria-label="Specimen actions">
+                  <button type="button" id="btn-download-story" class="utility-link" title="Download 1080x1920 PNG Story Card">
+                    Story PNG
+                  </button>
+                  <span class="utility-sep" aria-hidden="true">·</span>
+                  <button type="button" id="btn-download-ics" class="utility-link" title="Download Free 2027 .ics Calendar">
+                    Sync .ics
+                  </button>
+                  <span class="utility-sep" aria-hidden="true">·</span>
+                  <button type="button" id="btn-open-print-preview" class="utility-link" data-open-print-modal title="Open 1-Page Print Preview">
+                    Print Preview
+                  </button>
+                  <span class="utility-sep" aria-hidden="true">·</span>
+                  <button type="button" id="btn-copy-link" class="utility-link" title="Text this to a smart friend">
+                    Text a Friend
+                  </button>
+                </div>
+
+                <div id="compare-friend-wrap" class="compare-friend-wrap">
+                  <button type="button" id="btn-toggle-compare" class="compare-toggle-btn" aria-expanded="false">
+                    Compare a friend's birthday →
+                  </button>
+                  <div id="compare-panel" class="compare-panel" hidden>
+                    <div class="compare-controls">
+                      <label for="compare-month" class="sr-only">Friend Month</label>
+                      <select id="compare-month" class="compare-select">
+                        <option value="1">01 · Jan</option>
+                        <option value="2" selected>02 · Feb</option>
+                        <option value="3">03 · Mar</option>
+                        <option value="4">04 · Apr</option>
+                        <option value="5">05 · May</option>
+                        <option value="6">06 · Jun</option>
+                        <option value="7">07 · Jul</option>
+                        <option value="8">08 · Aug</option>
+                        <option value="9">09 · Sep</option>
+                        <option value="10">10 · Oct</option>
+                        <option value="11">11 · Nov</option>
+                        <option value="12">12 · Dec</option>
+                      </select>
+                      <label for="compare-day" class="sr-only">Friend Day</label>
+                      <select id="compare-day" class="compare-select"></select>
+                      <button type="button" id="btn-share-compare" class="btn btn-sm btn-primary">
+                        Text Both Results →
+                      </button>
+                    </div>
+                    <p id="compare-result" class="compare-result"></p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 2: INTERACTIVE 2027 DUAL-DATE 13x28 CALENDAR EXPLORER       -->
+    <!-- =================================================================== -->
+    <section id="explorer" class="explorer-section" aria-labelledby="explorer-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label accent-text">INTERACTIVE DUAL-DATE MATRIX // ALL 365 DAYS</span>
+            <h2 id="explorer-heading" class="section-title">2027 Year-At-A-Glance Explorer</h2>
+            <p class="section-desc">
+              Every month aligns into four crisp 7-day weeks with exact 2027 UTC lunar phases and the diagonal Gregorian 1st staircase.
+            </p>
+          </div>
+
+          <div class="explorer-controls">
+            <div class="mode-switch" role="group" aria-label="Weekday alignment mode">
+              <button type="button" class="mode-btn is-active" data-mode="real2027" aria-pressed="true">
+                <strong>2027 Real-World</strong>
+                <span>FRI – THU · Syncs with 2027</span>
+              </button>
+              <button type="button" class="mode-btn" data-mode="perpetual" aria-pressed="false">
+                <strong>Perpetual IFC</strong>
+                <span>SUN – SAT · Classic Fixed</span>
+              </button>
+            </div>
+
+            <button type="button" id="btn-toggle-staircase" class="staircase-toggle is-active" aria-pressed="true">
+              <span class="stair-swatch" aria-hidden="true"></span>
+              <span>Highlight Gregorian 1sts</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive 3-Receipt Proof Strip -->
+        <div id="receipt-strip" class="receipt-strip" role="region" aria-label="Calendar proof receipts">
+          <div class="receipt-pills" role="tablist">
+            <button type="button" class="receipt-pill is-active" data-receipt="moons" aria-selected="true">
+              Aug 2027: 2 New Moons
+            </button>
+            <button type="button" class="receipt-pill" data-receipt="kodak" aria-selected="false">
+              Q1 90d vs Q3 92d
+            </button>
+            <button type="button" class="receipt-pill" data-receipt="yearday" aria-selected="false">
+              Dec 31 = No Weekday
+            </button>
+          </div>
+          <p id="receipt-note" class="receipt-note" aria-live="polite">
+            Gregorian Aug 2027 crams two New Moons (Aug 2 &amp; Aug 31) into one month; in 13×28 every month has exactly one.
+          </p>
+        </div>
+
+        <!-- 365-Day Matrix Shell -->
+        <div class="matrix-shell">
+          <div class="matrix-scroll matrix-viewport">
+            <div id="matrix-grid" class="calendar-matrix matrix-grid" role="region" aria-label="365-day 2027 calendar matrix"></div>
+          </div>
+
+          <!-- Intercalary Year Day Banner -->
+          <div id="yearday-bar" class="yearday-bar" role="button" tabindex="0" aria-label="Select Year Day: December 29 (Gregorian Dec 31, 2027)">
+            <div class="yd-left">
+              <div class="yd-num">29</div>
+              <div>
+                <div class="yd-kicker">INTERCALARY DAY 365 // TIMELESS</div>
+                <div class="yd-title">Year Day · December 29</div>
+                <div class="yd-greg">Gregorian Dec 31, 2027 · Friday (No IFC Weekday)</div>
+              </div>
+            </div>
+            <p class="yd-note">
+              Placed outside the 7-day weekly cycle as an annual global holiday so every year restarts on Sunday forever.
+            </p>
+          </div>
+        </div>
+
+        <!-- Live Sticky Inspection HUD -->
+        <div id="inspector-bar" class="inspector-bar" aria-live="polite">
+          <div class="insp-date-group">
+            <span class="mono-label muted">INSPECTING</span>
+            <div id="insp-ifc" class="insp-ifc">SOL 14</div>
+            <div id="insp-greg" class="insp-greg">Thursday, Jul 1, 2027</div>
+          </div>
+
+          <div class="insp-detail-group">
+            <div id="insp-badge" class="insp-badge">MONTH 07 · SOL</div>
+            <div id="insp-doy" class="insp-meta">Day 182 / 365</div>
+            <div id="insp-wd-pair" class="insp-meta">2027: THU · Perpetual: SAT</div>
+            <div id="insp-astro" class="insp-meta">☾ Waning Crescent (12% lit)</div>
+          </div>
+
+          <div class="insp-actions">
+            <button type="button" id="btn-insp-select" class="btn btn-outline btn-sm">
+              Load in Converter ↑
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION 3: ARCHIVAL EDITIONS & STOREFRONT                           -->
+    <!-- =================================================================== -->
+    <section id="wall-editions" class="gallery-section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-head-compact">
+          <span class="mono-label accent-text">ARCHIVAL EDITIONS // DIGITAL PDF + PHYSICAL PRINT</span>
+          <h2 id="gallery-heading" class="section-title">Put 2027 On Your Wall</h2>
+          <p class="section-desc">
+            US Letter &amp; ISO A4/A3/A2 included · Printed locally in US, UK, EU &amp; AU — order by Dec 12 for holiday delivery.
+          </p>
+        </div>
+
+        <!-- 4 Photorealistic Wall Demo Gallery -->
+        <div class="demo-grid">
+          <figure class="demo-card">
+            <button
+              type="button"
+              class="demo-img-btn"
+              data-lightbox="assets/demo-1-wireo-sol.jpg"
+              data-caption="14-Page Wire-O Hanging Wall Calendar — Month 07 · SOL spread with real 2027 weekends, Full Moon, Solstice, July 1 badge, and side notes."
+            >
+              <img
+                src="assets/demo-1-wireo-sol.jpg"
+                alt="Wire-O spiral hanging wall calendar open to Month 07 SOL showing June 18 to July 15, 2027"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="zoom-badge">Inspect Full View +</span>
+            </button>
+            <figcaption class="demo-caption">
+              <div class="demo-meta">
+                <span class="mono-tag">EDITION 01 · SPIRAL WIRE-O</span>
+                <span class="demo-price">$34.99 Print / In $15 Bundle</span>
+              </div>
+              <h3>14-Page Hanging Wall Calendar</h3>
+              <p>One dedicated 28-day spread per month (including Month 07 · SOL) with lunar markers and dual Gregorian dates.</p>
+              <a href="https://www.lulu.com/shop/project-sol-2027/2027-2028-international-fixed-calendar-18-month-swiss-wire-o-wall-calendar/paperback/product-2m7nrej.html" target="_blank" rel="noopener noreferrer" class="demo-link" data-config-link="LULU_WIREO_URL">
+                Order Wire-O Edition →
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="demo-card">
+            <button
+              type="button"
+              class="demo-img-btn"
+              data-lightbox="assets/demo-2-linear-planner.jpg"
+              data-caption="Giant 36×24 Dual-Date Linear Wall Planner — All 13×28 days plus Year Day in one unbroken horizontal panorama with the Gregorian 1st staircase."
+            >
+              <img
+                src="assets/demo-2-linear-planner.jpg"
+                alt="Giant 36 by 24 inch Dual-Date Linear Wall Planner clipped above a minimalist wooden desk"
+                width="1264"
+                height="848"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="zoom-badge">Inspect Full View +</span>
+            </button>
+            <figcaption class="demo-caption">
+              <div class="demo-meta">
+                <span class="mono-tag">EDITION 02 · 36×24 LINEAR PLANNER</span>
+                <span class="demo-price">$39+ Print / In $15 Bundle</span>
+              </div>
+              <h3>Giant 36×24 Dual-Date Wall Planner</h3>
+              <p>See all 52 weeks simultaneously with shaded weekend columns and the Year Day callout.</p>
+              <a href="https://www.zazzle.com/2027_giant_36x24_linear_13_month_wall_planner_poster-256810521547140101" target="_blank" rel="noopener noreferrer" class="demo-link" data-config-link="ZAZZLE_STORE_URL">
+                Order Giant Wall Planner →
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="demo-card">
+            <button
+              type="button"
+              class="demo-img-btn"
+              data-lightbox="assets/demo-3-celestial-midnight.jpg"
+              data-caption="The Thirteen Moons — Walnut-Framed Celestial Midnight Edition plotting all 13 New Moons, 12 Full Moons, and 4 Solstices/Equinoxes in antique gold."
+            >
+              <img
+                src="assets/demo-3-celestial-midnight.jpg"
+                alt="Walnut-framed Midnight Navy and Gold Celestial 2027 Thirteen Moons Calendar Poster"
+                width="836"
+                height="1120"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="zoom-badge">Inspect Full View +</span>
+            </button>
+            <figcaption class="demo-caption">
+              <div class="demo-meta">
+                <span class="mono-tag">EDITION 03 · THE 13 MOONS</span>
+                <span class="demo-price">$31+ Print / In $15 Bundle</span>
+              </div>
+              <h3>The Thirteen Moons (Celestial)</h3>
+              <p>Astronomical art print charting all 13 New Moons and 4 Solstices in antique gold on deep navy.</p>
+              <a href="https://www.zazzle.com/2027_thirteen_moons_13_month_lunar_calendar_poster-256286262632836659" target="_blank" rel="noopener noreferrer" class="demo-link" data-config-link="ZAZZLE_CELESTIAL_URL">
+                Order Celestial Print →
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="demo-card">
+            <button
+              type="button"
+              class="demo-img-btn"
+              data-lightbox="assets/demo-4-swiss-kodak.jpg"
+              data-caption="Swiss Archival Poster — Pure Cotsworth-Eastman typographic system on warm cream paper with vermilion Month 07 SOL."
+            >
+              <img
+                src="assets/demo-4-swiss-kodak.jpg"
+                alt="Framed Swiss Archival 13-Month 2027 Calendar Poster on warm cream paper"
+                width="844"
+                height="1128"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="zoom-badge">Inspect Full View +</span>
+            </button>
+            <figcaption class="demo-caption">
+              <div class="demo-meta">
+                <span class="mono-tag">EDITION 04 · SWISS ARCHIVAL</span>
+                <span class="demo-price">$31+ Print / In $15 Bundle</span>
+              </div>
+              <h3>Swiss Archival Poster</h3>
+              <p>The definitive tribute to Kodak's 61-year calendar in museum-grade Swiss typography.</p>
+              <a href="https://www.zazzle.com/2027_swiss_kodak_13_month_fixed_calendar_poster-256786322311531059" target="_blank" rel="noopener noreferrer" class="demo-link" data-config-link="ZAZZLE_SWISS_URL">
+                Order Swiss Archival Print →
+              </a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 3-Tier Clean Pricing Strip -->
+        <div class="pricing-grid" aria-label="SOL-2027 Editions and Pricing">
+          <div class="tier-card">
+            <div class="tier-top">
+              <span class="mono-label">TIER 01 · DIGITAL STARTER</span>
+              <div class="tier-price">$0+ <small>Pay what you want</small></div>
+            </div>
+            <h3>Free Starter Printable</h3>
+            <p class="tier-desc">
+              Clean vector PDF ready for any home or office printer.
+            </p>
+            <ul class="tier-list">
+              <li>2027 1-Page Overview Sheet (US Letter + A4)</li>
+              <li>1-Page Print &amp; How-to-Read IFC Guide</li>
+              <li>Instant PDF download via Gumroad</li>
+            </ul>
+            <a href="https://7622406416853.gumroad.com/l/vaoynm" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full" data-config-link="GUMROAD_FREE_URL">
+              Download Free Starter ($0+)
+            </a>
+          </div>
+
+          <div class="tier-card tier-featured">
+            <div class="featured-ribbon">MOST POPULAR · COMPLETE ARCHIVE</div>
+            <div class="tier-top">
+              <span class="mono-label">TIER 02 · ALL 3 COLLECTIONS</span>
+              <div class="tier-price">$15 <small>One-time · 30+ files</small></div>
+            </div>
+            <h3>Complete Digital Master Bundle</h3>
+            <p class="tier-desc">
+              Every poster, 14-page monthly planner, and 36×24 giant wall sheet in 300 DPI vector PDF + PNG.
+            </p>
+            <ul class="tier-list">
+              <li><strong>Swiss Kodak Collection:</strong> Archival &amp; Noir + 14-Page Planners</li>
+              <li><strong>Giant Linear Wall Planner:</strong> 36×24 &amp; 24×18</li>
+              <li><strong>Celestial 13 Moons:</strong> Midnight Navy &amp; Parchment</li>
+              <li>US Letter &amp; ISO A4/A3/A2 included · Print locally</li>
+            </ul>
+            <a href="https://7622406416853.gumroad.com/l/puqgl" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" data-config-link="GUMROAD_MASTER_BUNDLE_URL">
+              Get Complete Master Bundle ($15)
+            </a>
+          </div>
+
+          <div class="tier-card">
+            <div class="tier-top">
+              <span class="mono-label">TIER 03 · SHIPPED TO YOUR DOOR</span>
+              <div class="tier-price">$34.99+ <small>Physical prints</small></div>
+            </div>
+            <h3>Physical Wire-O &amp; Framed Prints</h3>
+            <p class="tier-desc">
+              Printed locally in US, UK, EU &amp; AU on heavyweight archival matte stock — order by Dec 12 for holiday delivery.
+            </p>
+            <ul class="tier-list">
+              <li>18-Month Wire-O Wall Calendar (Lulu — 13 Months 2027 + Early 2028)</li>
+              <li>Giant 36×24 Dual-Date Linear Wall Planner (Zazzle)</li>
+              <li>Framed &amp; Unframed Swiss + Celestial Art Prints (Zazzle)</li>
+            </ul>
+            <div class="tier-multi-cta">
+              <a href="https://www.lulu.com/shop/project-sol-2027/2027-2028-international-fixed-calendar-18-month-swiss-wire-o-wall-calendar/paperback/product-2m7nrej.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-config-link="LULU_WIREO_URL">Wire-O Calendar</a>
+              <a href="https://www.zazzle.com/2027_giant_36x24_linear_13_month_wall_planner_poster-256810521547140101" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-config-link="ZAZZLE_STORE_URL">36×24 Planner</a>
+              <a href="https://www.zazzle.com/store/projectsol2027" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-config-link="ZAZZLE_GALLERY_URL">Framed Prints</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 3-Column Footer Colophon (Wave 23) -->
+  <footer class="colophon" role="contentinfo">
+    <div class="container colophon-inner-3col">
+      <div class="colophon-col">
+        <div class="colophon-brand">SOL · 2027</div>
+        <p class="colophon-meta">
+          International Fixed Calendar · 13 Months × 28 Days + 1 Year Day = 365 Days. 2027 Common Year (Jan 1 = Friday). UTC Astronomical Ephemeris.
+        </p>
+        <div class="colophon-lang-links">
+          <a href="/">English</a> · <a href="/de">Deutsch (/de)</a> · <a href="/es">Español (/es)</a>
+        </div>
+      </div>
+
+      <div class="colophon-col">
+        <span class="colophon-heading">Guides &amp; Use Cases</span>
+        <div class="colophon-link-list">
+          <a href="/adhd">ADHD Visual Planner</a>
+          <a href="/goodnotes">GoodNotes iPad</a>
+          <a href="/homeschool">Homeschool Astronomy</a>
+          <a href="/cycle-syncing">28-Day Cycle Syncing</a>
+          <a href="/kodak">Kodak 1928 Heritage</a>
+          <a href="/moons">13 New Moons in 2027</a>
+          <a href="/year-day">Dec 29 Year Day</a>
+          <a href="/2027">2027 Complete Overview</a>
+        </div>
+      </div>
+
+      <div class="colophon-col">
+        <span class="colophon-heading">Editions &amp; Storefronts</span>
+        <div class="colophon-link-list">
+          <a href="/wall-calendar">Wall Calendars Hub</a>
+          <a href="/printable">Printable PDF Hub</a>
+          <a href="/gifts">2027 Gift Guide</a>
+          <a href="/holiday-deals">Holiday Deals Hub</a>
+          <a href="https://7622406416853.gumroad.com/l/vaoynm" target="_blank" rel="noopener noreferrer" data-config-link="GUMROAD_FREE_URL">Free Starter PDF ($0+)</a>
+          <a href="https://7622406416853.gumroad.com/l/puqgl" target="_blank" rel="noopener noreferrer" data-config-link="GUMROAD_MASTER_BUNDLE_URL">$15 Master Vector Bundle</a>
+          <a href="https://www.lulu.com/shop/project-sol-2027/2027-2028-international-fixed-calendar-18-month-swiss-wire-o-wall-calendar/paperback/product-2m7nrej.html" target="_blank" rel="noopener noreferrer" data-config-link="LULU_WIREO_URL">18-Month Wire-O Wall Calendar ($34.99)</a>
+          <a href="https://www.zazzle.com/store/projectsol2027" target="_blank" rel="noopener noreferrer" data-config-link="ZAZZLE_GALLERY_URL">Zazzle Archival Wall Posters ($31–$41)</a>
+          <a href="https://7622406416853.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer" data-config-link="GUMROAD_AFFILIATE_URL">50% Creator Affiliates ($7.50/sale)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Wall Demos -->
+  <div id="lightbox-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="modal-dialog lightbox-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close image preview">×</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Launch Preview Modal -->
+  <div id="checkout-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+    <div class="modal-dialog checkout-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">×</button>
+      <span class="mono-label accent-text">PHYSICAL EDITION · FINAL PRESS PROOFING</span>
+      <h3 id="checkout-modal-title" class="modal-title">Physical Edition Opening Soon</h3>
+      <p id="checkout-modal-summary" class="modal-body"></p>
+      <div class="modal-meta-box">
+        <div><span>Fulfillment Partner:</span> <strong id="checkout-modal-provider">Lulu Print-on-Demand</strong></div>
+        <div><span>Target Retail:</span> <strong id="checkout-modal-price">$35+</strong></div>
+      </div>
+      <div class="modal-footer-actions">
+        <a id="checkout-modal-digital-cta" href="https://7622406416853.gumroad.com/l/puqgl" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">Print Today — Complete Digital Bundle ($15)</a>
+        <a id="checkout-modal-alert-cta" href="https://7622406416853.gumroad.com/l/vaoynm" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">Get Launch Alert + Free Starter ($0+)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Instant 1-Page Print-Preview Modal -->
+  <div id="print-preview-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="print-preview-title">
+    <div class="modal-dialog print-preview-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close print preview">×</button>
+      
+      <div class="print-preview-header">
+        <span class="mono-label accent-text">INSTANT 1-PAGE TEST-PRINT &amp; PREVIEW // 13×28 PERPETUAL</span>
+        <h3 id="print-preview-title" class="modal-title">SOL-2027 1-Page Overview Sheet</h3>
+        <p class="modal-body">
+          Preview the complete 2027 International Fixed Calendar on a single sheet before downloading. Test-print directly to your local printer, or grab the vector PDF bundle for ultra-crisp 300 DPI physical prints.
+        </p>
+      </div>
+
+      <div class="print-preview-toolbar">
+        <button type="button" id="btn-print-do-print" class="btn btn-vermilion">
+          Print Overview Sheet (Ctrl+P)
+        </button>
+        <a href="https://7622406416853.gumroad.com/l/vaoynm" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          Get Free Starter PDF ($0+) →
+        </a>
+        <a href="https://7622406416853.gumroad.com/l/puqgl" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+          Master Vector Bundle ($15) →
+        </a>
+      </div>
+
+      <!-- Printable 1-Page 13x28 Calendar Sheet Container -->
+      <div id="print-sheet" class="print-calendar-sheet" aria-label="SOL-2027 1-Page Calendar Sheet"></div>
+    </div>
+  </div>
+
+  <!-- Live Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
