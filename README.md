@@ -44,7 +44,7 @@ python3 lib/sol2027.py 2027-07-01
 - **Print-Shop 35-File 300 DPI Master Bundle (`$15`):** [`36×24`, `24×18`, `18×24`, 14-page Planners & Dark Editions on Gumroad](https://7622406416853.gumroad.com/l/puqgl).
 - **Physical 18-Month Wire-O Wall Calendar (`$34.99`):** [Lulu.com](https://www.lulu.com/shop/iker-velez/sol-2027-2028-18-month-fixed-calendar/paperback/product-2m7nrej.html) | **Archival Framed Posters (`$31–$41`):** [Zazzle Store](https://www.zazzle.com/store/projectsol2027).
 
-![SOL-2027 36x24 Linear Wall Planner](assets/demo-2-linear-wall.jpg)
+![SOL-2027 36x24 Linear Wall Planner](assets/demo-2-linear-planner.jpg)
 
 ## License
 
